@@ -22,7 +22,7 @@ Admins may at any time deactivate accounts of people who do not act in the spiri
 
 Please do set an avatar image, it helps give folks a feel for who you are.
 
-Introduce yourself in the who-are-you-though channel!
+Introduce yourself in the #who-are-you-though channel!
 
 ### Inviting Others
 
