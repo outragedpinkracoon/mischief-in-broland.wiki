@@ -4,9 +4,9 @@
 
 The community Admins are '@val' Valerie Dryden, '@paula' Paula Blackburn, '@Kat' Kat Kuhl and '@bee' Bee Flaherty.
 
-### New Channels
+## A Note on Vibes
 
-Only Admins can create new channels; DM us if you have a use case.
+This community is feral in the best possible way. We swear. We say irreverent things. We talk about dildos. We are crass, chaotic, and occasionally unhinged. If that's not your thing, this might not be your mischief. If it absolutely is your thing, welcome home.
 
 ## Policies
 
@@ -22,7 +22,7 @@ Introduce yourself in the #who-are-you-though channel!
 
 ### Inviting Others
 
-You can invite new people to Mischief in Broland without asking permission, but please consider whether the person will adhere to the Code of Conduct before inviting them. They must act in the spirit of this community and be part of an under-represented group in tech.
+You can invite new people to Mischief in Broland without asking permission by using the Slack 'add teammates' link, but please consider whether the person will adhere to the Code of Conduct before inviting them. They must act in the spirit of this community and be part of an under-represented group in tech.
 
 ### Chat Etiquette
 
