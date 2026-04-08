@@ -1,8 +1,4 @@
-Here you go:
-
----
-
-**Mischief in Broland** is an inclusive, welcoming, respectful place exclusively for under-represented folks in tech and optionally well-informed allies.
+**Mischief in Broland** is an inclusive, welcoming, respectful place exclusively for under-represented folks in tech and optionally well-informed allies. There wil
 
 ## Admins
 
