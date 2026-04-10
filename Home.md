@@ -1,4 +1,4 @@
-**Mischief in Broland** is an inclusive, welcoming, respectful place exclusively for under-represented folks in tech and optionally well-informed allies. There wil
+**Mischief in Broland** is an inclusive, welcoming, respectful place exclusively for under-represented folks (women, trans, neurodivergent, queer, disabled etc) in tech and optionally well-informed allies.
 
 ## Admins
 
@@ -28,15 +28,17 @@ You can invite new people to Mischief in Broland without asking permission by us
 
 Keep discussions inside threads to keep the main channels nice and tidy for new joiners and encourage content sharing.
 
-Please add emojis to people's posts so they know you liked it!
+Please add emojis to people's posts so they know you liked it! Try not to lurk if you can. Be visible! It's safe here!
+
+There will be irreverent, swearing language, men being yelled about in capslock and reference to things like sex toys. However, this is in good faith and in the spirit of cameraderie. We do not tolerate members acting disrespecfully to each other, or the wider community.
+
+It is a bit sweary. A bit raw. And that's the whole point.
 
 ## Code of Conduct
 
 The Mischief in Broland community exists to help us support each other through the challenges of being under-represented in tech, but respectful off-topic conversation is encouraged in the other defined channels.
 
 We do not tolerate harassment of people in any form, including but not limited to gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion. An Admin will deactivate your account without notice in these circumstances.
-
-There will be irreverent, swearing language, men being yelled about in capslock and reference to things like sex toys. However, this is in good faith and in the spirit of cameraderie. We do not tolerate members acting disrespecfully to each other, or the wider community.
 
 ## Act Kindly
 
