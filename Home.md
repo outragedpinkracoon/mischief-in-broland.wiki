@@ -36,11 +36,12 @@ The Mischief in Broland community exists to help us support each other through t
 
 We do not tolerate harassment of people in any form, including but not limited to gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion. An Admin will deactivate your account without notice in these circumstances.
 
+There will be irreverent, swearing language, men being yelled about in capslock and reference to things like sex toys. However, this is in good faith and in the spirit of cameraderie. We do not tolerate members acting disrespecfully to each other, or the wider community.
+
 ## Act Kindly
 
-Members should be careful about sharing anything from Mischief in Broland that could be considered confidential, e.g., when discussing jobs, people in the same company or CVs. This is a safe space but try not to use full names or anything identifiable from your company etc when sharing.
+I don't even need to say this but I will anyway just incase a bro sneaks in.
 
-* No bros. This isn't about gender. It's about energy. You know if you're a bro.
 * No fixing people who didn't ask to be fixed. Read the room. Sometimes people need validation not a five step action plan.
 * No naming and shaming. File the behaviour, not the LinkedIn profile.
 * No minimising. "It could be worse" goes in the bin. The actual bin, not our bin.
@@ -50,6 +51,10 @@ Members should be careful about sharing anything from Mischief in Broland that c
 * Respectful debate is great. Starting arguments for the sake of it is not.
 * Be mindful that your opinions affect other people (e.g. if you think return-to-office mandates are the best thing ever, read the room).
 * Always favour sharing over criticising.
+
+## Confidentiality and Respect
+
+Members should be careful about sharing anything from Mischief in Broland as we want this to be safe for everyone, and never anything that could be considered confidential, e.g., when discussing jobs or situations with people. Try not to use full names or anything identifiable from your company etc when sharing.
 
 ## Reporting Concerns & Violations
 
