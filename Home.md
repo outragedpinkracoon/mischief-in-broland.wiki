@@ -2,7 +2,7 @@
 
 ## Admins
 
-The community Admins are '@val' Valerie Dryden, '@paula' Paula Blackburn, '@Kat' Kat Kuhl and '@bee' Bee Flaherty.
+The community Admins are '@val' Valerie Dryden, '@paula' Paula Blackburn, '@Kat' Kat Kuhl, '@bee' Bee Flaherty, and '@liz' Liz Warner
 
 ## A Note on Vibes
 
@@ -56,7 +56,11 @@ I don't even need to say this but I will anyway just incase a bro sneaks in.
 
 ## Confidentiality and Respect
 
-Members should be careful about sharing anything from Mischief in Broland as we want this to be safe for everyone, and never anything that could be considered confidential, e.g., when discussing jobs or situations with people. Try not to use full names or anything identifiable from your company etc when sharing.
+Mischief in Broland follows the [Chatham House Rule](https://www.chathamhouse.org/about-us/chatham-house-rule) as we want this to be safe for everyone. The rule states:
+
+_When a meeting, or part thereof, is held under the Chatham House Rule, participants are free to use the information received, but neither the identity nor the affiliation of the speaker(s), nor that of any other participant, may be revealed._
+
+Generally: Never share anything that could be considered confidential, e.g., when discussing jobs or situations with people outside the group. Try not to use full names or anything identifiable from your company etc when sharing your own stories.
 
 ## Reporting Concerns & Violations
 
